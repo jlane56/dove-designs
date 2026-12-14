@@ -294,6 +294,14 @@
     @media (max-width: 768px) {
       #process, #discovery, #cta-banner, #photoshoot { margin-left: 1rem; margin-right: 1rem; border-radius: 22px; }
     }
+
+    /* Photo shoot offer: stacks to one column on phones */
+    .photoshoot { background: var(--charcoal); padding: 5rem 4rem; }
+    .photoshoot-grid { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    @media (max-width: 768px) {
+      .photoshoot { padding: 4rem 1.5rem; }
+      .photoshoot-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -439,8 +447,8 @@
   </section>
 
   <!-- ── PHOTOSHOOT OFFER ── -->
-  <section id="photoshoot" style="background:var(--charcoal);padding:5rem 4rem;">
-    <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;">
+  <section id="photoshoot" class="photoshoot">
+    <div class="photoshoot-grid">
       <div>
         <p class="section-eyebrow" style="color:var(--dusty-blue);">The Dove Difference</p>
         <h2 style="color:var(--cream);margin-bottom:1.25rem;">Every build includes a<br><em>photo shoot.</em></h2>
